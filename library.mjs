@@ -42,7 +42,7 @@ function textList(value, field, maxItems = 40, maxLength = 500) {
   return value.map(entry => entry.replace(/\s+/g, ' ').trim()).filter(Boolean);
 }
 
-function copyItem(item) { return {...item, ingredients: [...item.ingredients], steps: [...item.steps]}; }
+function copyItem(item) { return {...item, ingredients: [...(item.ingredients || [])], steps: [...(item.steps || [])]}; }
 
 function normalize(record, strict = false) {
   if (!record || typeof record !== 'object' || Array.isArray(record)) {
