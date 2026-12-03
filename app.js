@@ -1,4 +1,4 @@
-import { createLibrary, DEMO_ITEMS } from './library.mjs?v=20261117-category-cards-1';
+import { createLibrary, DEMO_ITEMS } from './library.mjs?v=20261203-github-demo-fix-2';
 import { locale, tr, setLocale, translatePage } from './i18n.mjs?v=20261203-memory-demo-1';
 import { artworkFor, artworkKey, clearArtwork } from './artwork.mjs?v=20261117-open-images-3';
 const $ = (s, root = document) => root.querySelector(s);
