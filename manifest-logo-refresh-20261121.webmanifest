@@ -1,0 +1,26 @@
+{
+  "id": "/na-potom-miniapp-preview/",
+  "name": "На потом — личная медиатека",
+  "short_name": "На потом",
+  "description": "Личная медиатека: сохраняй интересное и возвращайся к нему позже.",
+  "lang": "ru",
+  "start_url": "/na-potom-miniapp-preview/?demo=1",
+  "scope": "/na-potom-miniapp-preview/",
+  "display": "standalone",
+  "background_color": "#f2f4f5",
+  "theme_color": "#f2f4f5",
+  "icons": [
+    {
+      "src": "/na-potom-miniapp-preview/app-icon-192-logo-refresh-20261121.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/na-potom-miniapp-preview/brand-logo-logo-refresh-20261121.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

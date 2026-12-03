@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="ru" class="telegram-mini-app">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2f4f5">
+  <link rel="manifest" href="/na-potom-miniapp-preview/manifest-logo-refresh-20261121.webmanifest">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="На потом — личная медиатека фильмов, книг, статей, игр, событий, мест, рецептов и шуток">
+  <title>На потом — личная медиатека</title>
+  <link rel="canonical" href="https://alexus121.github.io/na-potom-miniapp-preview/">
+  <meta name="apple-mobile-web-app-title" content="На потом">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/na-potom-miniapp-preview/favicon-logo-refresh-20261121.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/na-potom-miniapp-preview/favicon-32-logo-refresh-20261121.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/na-potom-miniapp-preview/favicon-512-logo-refresh-20261121.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/na-potom-miniapp-preview/apple-touch-icon-logo-refresh-20261121.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261121-alika-brand-4">
+  <link rel="stylesheet" href="design.css?v=20261121-alika-brand-4">
+  <link rel="stylesheet" href="mobile.css?v=20261203-telegram-mini-app-2">
+  <link rel="stylesheet" href="liquid.css?v=20261121-alika-brand-4">
+  <link rel="stylesheet" href="shop-theme.css?v=20261121-logo-refresh-1">
+</head>
+<body>
+  <section id="authView" class="auth-screen public-home" aria-labelledby="telegramAuthTitle">
+    <div class="telegram-auth-state" aria-live="polite">
+      <img class="brand-wordmark-image" src="brand-wordmark-logo-refresh-20261121.svg" alt="На потом">
+      <h1 id="telegramAuthTitle">Подключаем твою коллекцию</h1>
+      <p id="connectionStatus" role="status">Открой Mini App через Telegram — аккаунт привяжется автоматически. Логин и пароль не нужны.</p>
+      <button id="retryConnection" class="text-btn hidden" type="button">Повторить подключение ↻</button>
+      <a id="staticDemoLink" class="source-link hidden" href="?demo=1">Открыть локальную демонстрацию →</a>
+    </div>
+    <header class="landing-topbar">
+      <a class="landing-brand" href="#top" aria-label="На потом — на главную"><img class="brand-wordmark-image" src="brand-wordmark-logo-refresh-20261121.svg" alt="На потом"></a>
+      <nav class="landing-nav" aria-label="Навигация по странице"><a href="#how">Как работает</a><a href="#inside">Что внутри</a></nav>
+      <div class="header-actions"><label class="language-control"><span>Язык</span><select class="language-select" aria-label="Язык интерфейса"><option value="ru">RU</option><option value="en">EN</option><option value="zh">中文</option></select></label><button class="landing-login landing-faq" type="button" data-action="faq">FAQ</button><button class="landing-login" type="button" data-action="focus-login">Войти <span>→</span></button></div>
+    </header>
+
+    <main class="landing-main" id="top">
+      <section class="landing-hero">
+        <div class="landing-copy">
+          <div class="eyebrow"><span class="spark">✦</span> Умная коллекция на каждый день</div>
+          <h1 id="authTitle">Не теряй интересное.<br><em>Сохраняй на потом.</em></h1>
+          <p>Сохраняй фильмы, книги, статьи, игры, события, места, рецепты и шутки из Reels, YouTube и любых подборок. «На потом» разложит всё по полочкам и поможет вернуться к нужному в правильный момент.</p>
+          <div class="landing-actions">
+            <button class="landing-primary" type="button" data-action="focus-register">Создать коллекцию <span>→</span></button>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="landing-how" id="how" aria-labelledby="howTitle">
+        <div class="landing-section-head"><span class="kicker">ТРИ ПРОСТЫХ ШАГА</span><h2 id="howTitle">От ссылки до личной коллекции</h2></div>
+        <div class="landing-guide" data-guide-carousel aria-label="Пошаговый гайд">
+          <div class="landing-guide-track faq-carousel-track" data-guide-track tabindex="0" aria-label="Экраны инструкции">
+            <article class="landing-guide-slide" aria-label="Шаг 1 из 3">
+              <div class="faq-screen faq-screen-capture landing-guide-screen" aria-hidden="true">
+                <div class="faq-screen-head"><img class="faq-mini-logo" src="brand-wordmark-logo-refresh-20261121.svg" alt="На потом"><span class="faq-mini-nav"><span>Медиатека</span><i>·</i><span>Личный кабинет</span></span></div>
+                <div class="faq-mini-headline">Не держи в голове.<br><em>Сохрани на потом.</em></div>
+                <p class="faq-mini-description">Фильмы, книги и идеи, к которым хочется вернуться.</p>
+                <div class="faq-mini-input"><span>Вставь ссылку</span><b>→</b></div>
+                <div class="faq-mini-actions"><span>＋ Добавить вручную</span><span>▧ Загрузить скриншот</span><span>✦ Разобрать текст</span></div>
+              </div>
+              <div class="landing-guide-copy"><span class="faq-slide-kicker">01 · ДОБАВЛЕНИЕ</span><h3>Отправь ссылку, текст или скриншот</h3><p>Вставь ссылку, загрузи снимок экрана или добавь карточку вручную. Сайт доступен с телефона и компьютера.</p></div>
+            </article>
+            <article class="landing-guide-slide" aria-label="Шаг 2 из 3">
+              <div class="faq-screen faq-screen-results landing-guide-screen" aria-hidden="true">
+                <div class="faq-screen-head"><img class="faq-mini-logo" src="brand-wordmark-logo-refresh-20261121.svg" alt="На потом"><span class="faq-mini-count">3 карточки</span></div>
+                <div class="faq-mini-results-title">Проверь, что нашёл AI</div>
+                <div class="faq-mini-result"><i>✓</i><span><small>ФИЛЬМ · 2023</small><b>Идеальные дни</b></span></div>
+                <div class="faq-mini-result"><i>✓</i><span><small>КНИГА</small><b>Завтра, завтра и снова завтра</b></span></div>
+                <div class="faq-mini-result"><i>✓</i><span><small>МЕСТО</small><b>Кофейня рядом</b></span></div>
+                <div class="faq-mini-save">Сохранить выбранное <b>→</b></div>
+              </div>
+              <div class="landing-guide-copy"><span class="faq-slide-kicker">02 · ПРОВЕРКА</span><h3>Проверь найденные карточки</h3><p>AI предложит названия и категории. Выбери нужное, сними отметки с лишнего — в коллекцию попадёт только то, что ты сохранишь.</p></div>
+            </article>
+            <article class="landing-guide-slide" aria-label="Шаг 3 из 3">
+              <div class="faq-screen faq-screen-library landing-guide-screen" aria-hidden="true">
+                <div class="faq-screen-head"><img class="faq-mini-logo" src="brand-wordmark-logo-refresh-20261121.svg" alt="На потом"><span class="faq-mini-nav"><span>Медиатека</span></span></div>
+                <div class="faq-mini-tabs"><span>Все</span><b><i>▤</i> Фильмы</b><span>Книги</span><span>Статьи</span><span>Игры</span></div>
+                <div class="faq-mini-search"><span aria-hidden="true">⌕</span><span>Название, заметка, категория</span></div>
+                <div class="faq-mini-library-cards"><div><span class="faq-mini-cover faq-mini-cover-film"></span><span class="faq-mini-card-copy"><span class="faq-mini-meta"><i>Фильм</i><b aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></b></span><strong>Идеальные дни</strong><em>2023 · Драма</em><hr><small>История о красоте повседневной жизни</small></span></div><div><span class="faq-mini-cover faq-mini-cover-book"></span><span class="faq-mini-card-copy"><span class="faq-mini-meta"><i>Книга</i><b aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></b></span><strong>Завтра, завтра и снова завтра</strong><em>Роман о дружбе и играх</em><hr><small>Заметка и описание — внутри карточки</small></span></div><div><span class="faq-mini-cover faq-mini-cover-place"></span><span class="faq-mini-card-copy"><span class="faq-mini-meta"><i>Место</i><b aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></b></span><strong>Кофейня рядом</strong><em>Городское пространство</em><hr><small>Открой, чтобы посмотреть подробности</small></span></div></div>
+              </div>
+              <div class="landing-guide-copy"><span class="faq-slide-kicker">03 · МЕДИАТЕКА</span><h3>Возвращайся, когда будет время</h3><p>Карточки хранятся в твоём аккаунте. Ищи по категориям, добавляй заметки и отмечай то, что уже посмотрел, прочитал или посетил.</p></div>
+            </article>
+          </div>
+          <div class="landing-guide-controls">
+            <span class="landing-guide-counter" data-guide-counter aria-live="polite">ШАГ 1 ИЗ 3</span>
+            <div class="faq-carousel-dots" role="group" aria-label="Выбрать шаг">
+              <button type="button" data-guide-slide="0" aria-label="Шаг 1" aria-current="true"></button>
+              <button type="button" data-guide-slide="1" aria-label="Шаг 2" aria-current="false"></button>
+              <button type="button" data-guide-slide="2" aria-label="Шаг 3" aria-current="false"></button>
+            </div>
+            <div class="faq-carousel-nav">
+              <button type="button" data-guide-prev aria-label="Предыдущий шаг" disabled>←</button>
+              <button type="button" data-guide-next aria-label="Следующий шаг">→</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="inside-section" id="inside">
+        <div><span class="kicker">ВСЁ В ОДНОМ МЕСТЕ</span><h2>Одна коллекция.<br>На всех устройствах.</h2><p>Добавь сайт на главный экран iPhone или Android — он будет запускаться как приложение. После входа твоя коллекция доступна на всех устройствах.</p></div>
+        <div class="device-list"><div><b>WEB</b><span>Работает сейчас</span></div><div><b>IPHONE</b><span>Добавить на экран</span></div><div><b>ANDROID</b><span>Установить приложение</span></div></div>
+      </section>
+
+      <section class="login-section" id="login">
+        <div class="login-copy"><span class="kicker">ЛИЧНОЕ ПРОСТРАНСТВО</span><h2>Создай свою коллекцию</h2><p>Укажи логин, почту и пароль. Чтобы открыть аккаунт, сначала подтверди почту по ссылке из письма.</p></div>
+        <div class="auth-card">
+          <div class="auth-tabs" role="tablist" aria-label="Вход или регистрация"><button class="active" id="loginTab" type="button" role="tab" aria-selected="true">Войти</button><button id="registerTab" type="button" role="tab" aria-selected="false">Регистрация</button></div>
+          <form id="loginForm" class="edit-form" method="post">
+            <label>Логин<input id="loginUsername" type="text" required autocomplete="username" minlength="3" maxlength="30" placeholder="Твой логин"></label>
+            <label>Пароль<span class="password-field"><input id="loginPassword" type="password" required autocomplete="current-password" minlength="8" maxlength="128" placeholder="Твой пароль"><button class="password-toggle" type="button" data-password-toggle="loginPassword" aria-label="Показать пароль" aria-pressed="false" title="Показать пароль"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></button></span></label>
+            <p id="loginError" class="form-error" role="alert"></p>
+            <button id="loginSubmit" class="primary" type="submit">Открыть коллекцию <span>→</span></button>
+            <button id="forgotButton" class="text-btn forgot-button" type="button">Забыли пароль?</button>
+            <button id="openVerificationResend" class="text-btn verification-resend-link" type="button">Не пришло письмо подтверждения?</button>
+          </form>
+          <form id="registerForm" class="edit-form hidden" method="post">
+            <label>Придумай логин<input id="registerUsername" type="text" required autocomplete="username" minlength="3" maxlength="30" placeholder="Например, alexey"></label>
+            <label>Электронная почта<input id="registerEmail" type="email" required autocomplete="email" maxlength="254" placeholder="name@example.com"></label>
+            <label>Придумай пароль<span class="password-field"><input id="registerPassword" type="password" required autocomplete="new-password" minlength="8" maxlength="128" placeholder="Минимум 8 символов"><button class="password-toggle" type="button" data-password-toggle="registerPassword" aria-label="Показать пароль" aria-pressed="false" title="Показать пароль"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></button></span></label>
+            <p class="auth-note">Подтверди почту по ссылке из письма, чтобы войти в аккаунт.</p>
+            <p id="registerError" class="form-error" role="alert"></p>
+            <button id="registerSubmit" class="primary" type="submit">Создать аккаунт <span>→</span></button>
+          </form>
+          <section id="verificationPending" class="verification-pending hidden" aria-labelledby="verificationPendingTitle">
+            <span class="kicker">ПОДТВЕРЖДЕНИЕ ПОЧТЫ</span><h3 id="verificationPendingTitle">Проверь почту</h3>
+            <p id="verificationPendingMessage"></p><p id="verificationPendingEmail" class="verification-email"></p>
+            <p id="verificationPendingFeedback" class="form-success" role="status"></p><p id="verificationPendingError" class="form-error" role="alert"></p>
+            <button id="resendPendingVerification" class="primary" type="button">Отправить письмо ещё раз <span>↻</span></button>
+            <button id="verificationBackToLogin" class="text-btn" type="button">Я подтвердил почту — войти</button>
+          </section>
+          <p class="auth-note">У каждого аккаунта отдельная закрытая коллекция.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="landing-footer"><a class="landing-brand" href="#top"><img class="brand-wordmark-image" src="brand-wordmark-logo-refresh-20261121.svg" alt="На потом"></a><p>Не держи в голове. Сохрани на потом.</p><small>Временное демо · изменения не сохраняются после закрытия.</small></footer>
+  </section>
+  <div class="shell hidden" id="appShell" data-view="home">
+    <header class="topbar">
+      <button class="wordmark" data-view="home" aria-label="На главную"><img class="brand-wordmark-image" src="brand-wordmark-logo-refresh-20261121.svg" alt="На потом"></button>
+
+      <nav class="desktop-nav" aria-label="Навигация">
+        <button type="button" class="active" data-view="home" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Главная</span></button>
+        <button type="button" data-view="library"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 4h14M3 10h14M3 16h14"/></svg><span>Медиатека</span></button>
+        <button type="button" data-action="profile" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="6.5" r="3"/><path d="M4 17v-1a6 6 0 0 1 12 0v1z"/></svg><span>Личный кабинет</span></button>
+      </nav>
+      <div class="header-actions"><label class="language-control"><span>Язык</span><select class="language-select" aria-label="Язык интерфейса"><option value="ru">RU</option><option value="en">EN</option><option value="zh">中文</option></select></label><button class="support-button" type="button" data-action="faq">FAQ</button></div>
+    </header>
+
+    <main>
+      <div id="storageError" class="error-notice hidden" role="alert"></div>
+      <section class="hero" id="homeView">
+        <h1>Не держи в голове.<br><em>Сохрани на потом.</em></h1>
+        <p class="lead">Фильмы, книги, статьи, игры, события, места, рецепты и шутки, к которым хочется вернуться. Собери всё интересное в одном месте.</p>
+        <form class="capture" id="captureForm">
+          <label for="urlInput">Сохрани ссылку</label>
+          <div class="capture-row"><span class="link-icon" aria-hidden="true">↗</span><input id="urlInput" type="url" required placeholder="Вставь ссылку" autocomplete="url"><button type="submit" class="send" aria-label="Сохранить ссылку">→</button></div>
+          <div class="capture-actions">
+            <button type="button" class="text-btn" id="addManual">＋ Добавить вручную</button>
+            <button type="button" class="text-btn upload-screenshot" id="uploadScreenshot">▧ Загрузить скриншот</button>
+            <button type="button" class="text-btn" id="aiButton">✦ Разобрать текст</button>
+            <input class="capture-file-input" id="captureImage" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Выбрать скриншот для разбора">
+          </div>
+          <p class="capture-hint" id="captureHint">Вставь публичную ссылку, чтобы разобрать подборку. Видео по ссылке можно разбирать длительностью до 3 минут. Скриншот можно загрузить кнопкой выше; он отправится в AI и не сохранится в медиатеке.</p><p class="ai-availability" id="aiAvailability">Подключаем AI. Пока можно сохранять вручную.</p><p class="trial-status hidden" id="trialStatusHome" role="status"></p>
+        </form>
+      </section>
+      <section class="library-view hidden" id="libraryView">
+        <button class="back" data-view="home">← Назад</button><h1>Всё, что ждёт<br><em>своего момента.</em></h1>
+        <nav class="filters library-category-filters" id="filters" aria-label="Категории">
+        <button type="button" class="active" data-filter="all" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3h5v5H3zM12 3h5v5h-5zM3 12h5v5H3zM12 12h5v5h-5z"/></svg><span>Все</span><b>0</b></button>
+        <button type="button" data-filter="film" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2"/><path d="M7 3v14m6-14v14M3 7h4m6 0h4M3 13h4m6 0h4"/></svg><span>Фильмы</span><b>0</b></button>
+        <button type="button" data-filter="book" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 5c-2-2-5-2-7-1v11c2-1 5-1 7 1 2-2 5-2 7-1V4c-2-1-5-1-7 1zm0 0v11"/></svg><span>Книги</span><b>0</b></button>
+        <button type="button" data-filter="article" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h7l3 3V17H5zM12 2.5v3h3M8 9h4m-4 3h4m-4 3h4"/></svg><span>Статьи</span><b>0</b></button>
+        <button type="button" data-filter="game" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 6h8a3 3 0 0 1 2.9 2.3l1 4.1a2 2 0 0 1-3.3 1.9L12.5 12h-5l-2.1 2.3a2 2 0 0 1-3.3-1.9l1-4.1A3 3 0 0 1 6 6z"/><path d="M6.5 8.5v3m-1.5-1.5h3m5-.5h.01m2 2h.01"/></svg><span>Игры</span><b>0</b></button>
+        <button type="button" data-filter="event" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4.5" width="14" height="13" rx="2"/><path d="M6.5 2.5v4m7-4v4M3 8h14m-10 3h2m3 0h2m-7 3h2"/></svg><span>События</span><b>0</b></button>
+        <button type="button" data-filter="place" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 8c0 4-6 9-6 9S4 12 4 8a6 6 0 0 1 12 0z"/><circle cx="10" cy="8" r="2"/></svg><span>Места</span><b>0</b></button>
+        <button type="button" data-filter="joke" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M7 8h.01M13 8h.01m-6 4a4 4 0 0 0 6 0"/></svg><span>Шутки</span><b>0</b></button>
+        <button type="button" data-filter="recipe" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3v6m3-6v6M5 6h3m-1.5 3v8m7.5-14v14m0-14c2 2 2 5 0 7"/></svg><span>Рецепты</span><b>0</b></button>
+        <button type="button" data-filter="custom" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.8 11.8 8l5.4 2-5.4 2L10 17.2 8.2 12l-5.4-2 5.4-2L10 2.8Z"/><path d="m15.7 2 .7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2Z"/></svg><span>Своё</span><b>0</b></button>
+        </nav>
+
+        <div class="search"><span aria-hidden="true">⌕</span><input id="searchInput" aria-label="Поиск в медиатеке" placeholder="Название, заметка, категория"></div>
+        <div class="library-toolbar"><label>Показать <select id="statusFilter"><option value="all">Всё</option><option value="planned">Хочу</option><option value="done">Готово</option></select></label><label>Добавлено <select id="dateSort" aria-label="Сортировка по дате добавления"><option value="newest">Сначала новые</option><option value="oldest">Сначала старые</option></select></label><div class="toolbar-buttons"><button class="text-btn" id="refreshLibrary" type="button">Обновить ↻</button></div></div>
+        <div class="library-list" id="libraryList"></div>
+      </section>
+    </main>
+    <nav class="bottom-nav" aria-label="Мобильная навигация">
+      <button type="button" class="active" data-view="home" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Главная</button>
+      <button type="button" data-view="library"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Медиатека</button>
+      <button type="button" class="add-mobile" id="addMobile" aria-label="Открыть быстрые действия"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button type="button" class="buy-generations-nav hidden" id="mobileBillingButton" data-billing aria-label="Купить генерации"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/><path d="m19 14 1.2 2.8L23 18l-2.8 1.2L19 22l-1.2-2.8L15 18l2.8-1.2L19 14z"/></svg><span>Купить</span></button>
+      <button type="button" class="account-nav" data-action="profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20v-1a5 5 0 0 1 5-5h5a5 5 0 0 1 5 5v1z"/></svg>Кабинет</button>
+    </nav>
+  </div>
+
+  <dialog id="quickActionsDialog" class="sheet mobile-quick-actions" aria-labelledby="quickActionsTitle">
+    <button class="close" data-close aria-label="Закрыть">×</button>
+    <span class="kicker">БЫСТРЫЕ ДЕЙСТВИЯ</span><h2 id="quickActionsTitle">Что добавить?</h2>
+    <div class="quick-actions-list">
+      <button type="button" data-quick-action="link"><span class="quick-action-icon" aria-hidden="true">↗</span><span><b>Вставить ссылку</b><small>Сохранить ролик или подборку</small></span></button>
+      <button type="button" data-quick-action="screenshot"><span class="quick-action-icon" aria-hidden="true">▧</span><span><b>Загрузить скриншот</b><small>Найти карточки на изображении</small></span></button>
+      <button type="button" data-quick-action="analyze"><span class="quick-action-icon" aria-hidden="true">✦</span><span><b>Разобрать текст</b><small>Найти карточки и названия</small></span></button>
+      <button type="button" data-quick-action="manual"><span class="quick-action-icon" aria-hidden="true">＋</span><span><b>Добавить вручную</b><small>Создать карточку самому</small></span></button>
+    </div>
+  </dialog>
+  <dialog id="faqDialog" class="sheet faq-dialog" aria-labelledby="faqTitle">
+    <button class="close" data-close aria-label="Закрыть">×</button>
+    <span class="kicker">FAQ</span>
+    <h2 id="faqTitle">Как пользоваться и установить</h2>
+    <p class="faq-intro">Три короткие инструкции — с подсказками, куда нажимать.</p>
+
+    <section class="faq-section" aria-labelledby="faqUseTitle">
+      <div class="faq-section-heading"><span class="faq-section-index">01 · САЙТ</span><h3 id="faqUseTitle">Как пользоваться</h3><p>Сохраняй интересное по ссылке, тексту или скриншоту.</p></div>
+      <div class="faq-carousel" data-guide-carousel aria-label="Как пользоваться сайтом">
+        <div class="faq-carousel-toolbar"><span data-guide-counter aria-live="polite">ШАГ 1 ИЗ 3</span><div class="faq-carousel-nav"><button data-guide-prev type="button" aria-label="Предыдущий шаг" disabled>←</button><button data-guide-next type="button" aria-label="Следующий шаг">→</button></div></div>
+        <div class="faq-carousel-track" data-guide-track tabindex="0" aria-label="Слайды инструкции по сайту">
+          <article class="faq-slide" aria-label="Шаг 1 из 3">
+            <div class="faq-screen faq-screen-capture" aria-hidden="true"><div class="faq-screen-head"><img class="faq-mini-logo" src="brand-wordmark-logo-refresh-20261121.svg" alt="На потом"><span class="faq-mini-nav"><span>Медиатека</span><i>·</i><span>Личный кабинет</span></span></div><div class="faq-mini-headline">Не держи в голове.<br><em>Сохрани на потом.</em></div><p class="faq-mini-description">Фильмы, книги и идеи, к которым хочется вернуться.</p><div class="faq-mini-input"><span>Вставь ссылку</span><b>→</b></div><div class="faq-mini-actions"><span>＋ Вручную</span><span>▧ Скриншот</span><span>✦ Текст</span></div></div>
+            <div class="faq-slide-copy"><span class="faq-slide-kicker">01 · ДОБАВЬ</span><h3>Отправь ссылку, текст или скриншот</h3><p>Ссылку вставь в поле. Текст можно разобрать отдельно, а снимок экрана загрузить прямо с телефона.</p></div>
+          </article>
+          <article class="faq-slide" aria-label="Шаг 2 из 3">
+            <div class="faq-screen faq-screen-results" aria-hidden="true"><div class="faq-screen-head"><img class="faq-mini-logo" src="brand-wordmark-logo-refresh-20261121.svg" alt="На потом"><span class="faq-mini-count">3 карточки</span></div><div class="faq-mini-results-title">Проверь, что нашёл AI</div><div class="faq-mini-result"><i>✓</i><span><small>ФИЛЬМ · 2023</small><b>Идеальные дни</b></span></div><div class="faq-mini-result"><i>✓</i><span><small>КНИГА</small><b>Завтра, завтра и снова завтра</b></span></div><div class="faq-mini-result"><i>✓</i><span><small>МЕСТО</small><b>Кофейня рядом</b></span></div><div class="faq-mini-save">Сохранить выбранное <b>→</b></div></div>
+            <div class="faq-slide-copy"><span class="faq-slide-kicker">02 · ПРОВЕРЬ</span><h3>Оставь только нужные карточки</h3><p>Проверь названия и категории, сними отметки с лишнего и сохрани выбранное.</p></div>
+          </article>
+          <article class="faq-slide" aria-label="Шаг 3 из 3">
+            <div class="faq-screen faq-screen-library" aria-hidden="true"><div class="faq-screen-head"><img class="faq-mini-logo" src="brand-wordmark-logo-refresh-20261121.svg" alt="На потом"><span class="faq-mini-nav"><span>Медиатека</span></span></div><div class="faq-mini-tabs"><span>Все</span><b><i>▤</i> Фильмы</b><span>Книги</span><span>Статьи</span></div><div class="faq-mini-search"><span aria-hidden="true">⌕</span><span>Название, заметка, категория</span></div><div class="faq-mini-library-cards faq-mini-library-cards-current"><div><span class="faq-mini-cover faq-mini-cover-film"></span><span class="faq-mini-card-copy"><span class="faq-mini-meta"><i>Фильм</i><b aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></b></span><strong>Идеальные дни</strong><em>2023 · Драма</em><hr><small>История о красоте повседневной жизни</small></span></div><div><span class="faq-mini-cover faq-mini-cover-book"></span><span class="faq-mini-card-copy"><span class="faq-mini-meta"><i>Книга</i><b aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></b></span><strong>Завтра, завтра и снова завтра</strong><em>Роман о дружбе и играх</em><hr><small>Заметка и описание внутри карточки</small></span></div><div><span class="faq-mini-cover faq-mini-cover-place"></span><span class="faq-mini-card-copy"><span class="faq-mini-meta"><i>Место</i><b aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></b></span><strong>Кофейня рядом</strong><em>Городское пространство</em><hr><small>Открой подробности карточки</small></span></div></div></div>
+            <div class="faq-slide-copy"><span class="faq-slide-kicker">03 · ВЕРНИСЬ</span><h3>Открывай карточки, когда будет время</h3><p>Ищи по категориям, читай заметки и отмечай фильмы, книги и места, к которым уже вернулся.</p></div>
+          </article>
+        </div>
+        <div class="faq-carousel-dots" role="group" aria-label="Выбрать шаг"><button type="button" data-guide-slide="0" aria-label="Шаг 1" aria-current="true"></button><button type="button" data-guide-slide="1" aria-label="Шаг 2" aria-current="false"></button><button type="button" data-guide-slide="2" aria-label="Шаг 3" aria-current="false"></button></div>
+      </div>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faqIphoneTitle">
+      <div class="faq-section-heading"><span class="faq-section-index">02 · IPHONE</span><h3 id="faqIphoneTitle">Установить на iPhone</h3><p>Добавь сайт на экран «Домой» через Safari — и открывай его как приложение.</p></div>
+      <div class="faq-carousel" data-guide-carousel aria-label="Установка на iPhone">
+        <div class="faq-carousel-toolbar"><span data-guide-counter aria-live="polite">ШАГ 1 ИЗ 3</span><div class="faq-carousel-nav"><button data-guide-prev type="button" aria-label="Предыдущий шаг" disabled>←</button><button data-guide-next type="button" aria-label="Следующий шаг">→</button></div></div>
+        <div class="faq-carousel-track" data-guide-track tabindex="0" aria-label="Слайды установки на iPhone">
+          <article class="faq-slide" aria-label="Шаг 1 из 3">
+            <div class="faq-device-visual" aria-hidden="true"><div class="faq-phone faq-phone-iphone faq-phone-screenshot-frame"><img class="faq-phone-screenshot" src="/na-potom-miniapp-preview/faq-mobile-screen.png" alt=""></div><span class="faq-tap-caption">Нажми «Поделиться» в Safari</span></div>
+            <div class="faq-slide-copy"><span class="faq-slide-kicker">01 · ОТКРОЙ САЙТ</span><h3>Открой na-potom.su в Safari</h3><p>На панели Safari нажми кнопку «Поделиться» — квадрат со стрелкой вверх.</p></div>
+          </article>
+          <article class="faq-slide" aria-label="Шаг 2 из 3">
+            <div class="faq-device-visual" aria-hidden="true"><div class="faq-phone faq-phone-iphone faq-phone-dim faq-phone-screenshot-frame"><img class="faq-phone-screenshot" src="/na-potom-miniapp-preview/faq-mobile-screen.png" alt=""><div class="faq-ios-share-sheet"><div class="faq-sheet-handle"></div><span class="faq-sheet-title">na-potom.su</span><div class="faq-share-row"><b>Копировать</b><b>В закладки</b><b>Найти на странице</b></div><div class="faq-action-row"><span>＋</span><b>Добавить в избранное</b></div><div class="faq-action-row faq-action-highlight"><span>⌂</span><b>На экран «Домой»</b><i>›</i></div><div class="faq-action-row"><span>↗</span><b>Печать</b></div></div></div><span class="faq-tap-caption">Выбери «На экран „Домой“»</span></div>
+            <div class="faq-slide-copy"><span class="faq-slide-kicker">02 · НАЙДИ ДЕЙСТВИЕ</span><h3>Выбери «На экран Домой»</h3><p>Прокрути список действий вниз. Если пункта нет, открой «Изменить действия» и добавь его.</p></div>
+          </article>
+          <article class="faq-slide" aria-label="Шаг 3 из 3">
+            <div class="faq-device-visual" aria-hidden="true"><div class="faq-phone faq-phone-iphone faq-phone-screenshot-frame"><img class="faq-phone-screenshot" src="/na-potom-miniapp-preview/faq-mobile-screen.png" alt=""><div class="faq-add-screen"><div class="faq-add-screen-title">Добавить на экран «Домой»</div><div class="faq-app-preview"><span class="faq-app-icon"><img src="/na-potom-miniapp-preview/app-icon-192-logo-refresh-20261121.png" alt=""></span><span><b>На потом</b><small>na-potom.su</small></span></div><div class="faq-toggle-row"><b>Открывать как веб-приложение</b><span>●</span></div><div class="faq-add-confirm">Добавить</div></div></div><span class="faq-tap-caption">Нажми «Добавить»</span></div>
+            <div class="faq-slide-copy"><span class="faq-slide-kicker">03 · ГОТОВО</span><h3>Подтверди добавление</h3><p>Оставь название «На потом» и нажми «Добавить». Иконка появится на экране «Домой».</p></div>
+          </article>
+        </div>
+        <div class="faq-carousel-dots" role="group" aria-label="Выбрать шаг"><button type="button" data-guide-slide="0" aria-label="Шаг 1" aria-current="true"></button><button type="button" data-guide-slide="1" aria-label="Шаг 2" aria-current="false"></button><button type="button" data-guide-slide="2" aria-label="Шаг 3" aria-current="false"></button></div>
+      </div>
+      <a class="faq-source-link" href="https://support.apple.com/guide/iphone/iphea86e5236/26/ios" target="_blank" rel="noopener noreferrer">Инструкция Apple ↗</a>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faqAndroidTitle">
+      <div class="faq-section-heading"><span class="faq-section-index">03 · ANDROID</span><h3 id="faqAndroidTitle">Установить на Android</h3><p>В Chrome можно добавить сайт на главный экран или установить его как веб-приложение.</p></div>
+      <div class="faq-carousel" data-guide-carousel aria-label="Установка на Android">
+        <div class="faq-carousel-toolbar"><span data-guide-counter aria-live="polite">ШАГ 1 ИЗ 3</span><div class="faq-carousel-nav"><button data-guide-prev type="button" aria-label="Предыдущий шаг" disabled>←</button><button data-guide-next type="button" aria-label="Следующий шаг">→</button></div></div>
+        <div class="faq-carousel-track" data-guide-track tabindex="0" aria-label="Слайды установки на Android">
+          <article class="faq-slide" aria-label="Шаг 1 из 3">
+            <div class="faq-device-visual" aria-hidden="true"><div class="faq-phone faq-phone-android faq-phone-screenshot-frame"><img class="faq-phone-screenshot" src="/na-potom-miniapp-preview/faq-mobile-screen.png" alt=""><div class="faq-android-status-overlay"><b>11:27</b><span>▮▮▮ ◉ ▰</span></div></div><span class="faq-tap-caption">Открой меню ⋮ в Chrome</span></div>
+            <div class="faq-slide-copy"><span class="faq-slide-kicker">01 · ОТКРОЙ САЙТ</span><h3>Открой na-potom.su в Chrome</h3><p>Когда загрузится сайт, нажми меню с тремя точками в правом верхнем углу.</p></div>
+          </article>
+          <article class="faq-slide" aria-label="Шаг 2 из 3">
+            <div class="faq-device-visual" aria-hidden="true"><div class="faq-phone faq-phone-android faq-phone-dim faq-phone-screenshot-frame"><img class="faq-phone-screenshot" src="/na-potom-miniapp-preview/faq-mobile-screen.png" alt=""><div class="faq-android-status-overlay"><b>11:27</b><span>▮▮▮ ◉ ▰</span></div><div class="faq-android-toolbar faq-android-toolbar-overlay"><span>⌂</span><b>na-potom.su</b><span>▢</span><span>⋮</span></div><div class="faq-android-menu"><span>Новая вкладка</span><span>История</span><span>Скачать файл</span><span>Поделиться…</span><b>Установить приложение</b><span>Настройки</span></div></div><span class="faq-tap-caption">Нажми «Установить приложение»</span></div>
+            <div class="faq-slide-copy"><span class="faq-slide-kicker">02 · ВЫБЕРИ УСТАНОВКУ</span><h3>Найди установку в меню</h3><p>Нажми «Установить приложение» или «Установить и создать ярлык» — название зависит от версии Chrome.</p></div>
+          </article>
+          <article class="faq-slide" aria-label="Шаг 3 из 3">
+            <div class="faq-device-visual" aria-hidden="true"><div class="faq-phone faq-phone-android faq-phone-screenshot-frame faq-phone-dim"><img class="faq-phone-screenshot" src="/na-potom-miniapp-preview/faq-mobile-screen.png" alt=""><div class="faq-android-status-overlay"><b>11:27</b><span>▮▮▮ ◉ ▰</span></div><div class="faq-android-toolbar faq-android-toolbar-overlay"><span>⌂</span><b>na-potom.su</b><span>▢</span><span>⋮</span></div><div class="faq-android-install-dialog"><span class="faq-app-icon"><img src="/na-potom-miniapp-preview/app-icon-192-logo-refresh-20261121.png" alt=""></span><h4>Установить приложение?</h4><p>На потом</p><div><span>Отмена</span><b>Установить</b></div></div><div class="faq-android-bottom"><span>‹</span><span>○</span><span>□</span></div></div><span class="faq-tap-caption">Подтверди «Установить»</span></div>
+            <div class="faq-slide-copy"><span class="faq-slide-kicker">03 · ГОТОВО</span><h3>Подтверди установку</h3><p>Нажми «Установить». Иконка появится на главном экране; открой её и войди в аккаунт.</p></div>
+          </article>
+        </div>
+        <div class="faq-carousel-dots" role="group" aria-label="Выбрать шаг"><button type="button" data-guide-slide="0" aria-label="Шаг 1" aria-current="true"></button><button type="button" data-guide-slide="1" aria-label="Шаг 2" aria-current="false"></button><button type="button" data-guide-slide="2" aria-label="Шаг 3" aria-current="false"></button></div>
+      </div>
+      <a class="faq-source-link" href="https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid&amp;hl=ru" target="_blank" rel="noopener noreferrer">Инструкция Google Chrome ↗</a>
+    </section>
+    <button class="faq-contact" type="button" data-support-link>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3.4 2.9 10.5c-.9.3-.9 1.6.1 1.9l4.8 1.5 1.8 5.2c.3.8 1.3.9 1.8.3l2.7-3.1 4.7 3.5c.8.6 1.8.1 2-.8l2.7-14c.2-1.1-.7-1.9-2-1.6ZM9.2 13.4l9.4-6c.4-.3.9.1.5.4l-7.8 7.1-.4 3.5-1.7-5Z"/></svg>
+      <span>Связаться с поддержкой</span><span aria-hidden="true">→</span>
+    </button>
+  </dialog>
+  <dialog id="supportDialog" class="sheet support-dialog" aria-labelledby="supportTitle">
+    <button class="close" data-close aria-label="Закрыть">×</button>
+    <span class="kicker">ПОДДЕРЖКА</span>
+    <h2 id="supportTitle">Чем помочь?</h2>
+    <p class="support-intro">Опиши вопрос — ответим на указанную почту.</p>
+    <form id="supportForm" class="edit-form">
+      <label>Почта для ответа<input id="supportEmail" type="email" required autocomplete="email" maxlength="254" placeholder="name@example.com"></label>
+      <label>Тема<select id="supportTopic" required><option value="question">Вопрос</option><option value="problem">Проблема на сайте</option><option value="idea">Предложение</option><option value="other">Другое</option></select></label>
+      <label>Сообщение<textarea id="supportMessage" required minlength="8" maxlength="3000" rows="5" placeholder="Расскажи, что произошло или что хотелось бы улучшить"></textarea></label>
+      <label class="support-honeypot" aria-hidden="true">Сайт<input id="supportWebsite" tabindex="-1" autocomplete="off"></label>
+      <p id="supportError" class="form-error" role="alert"></p>
+      <p id="supportSuccess" class="form-success" role="status"></p>
+      <button id="supportSubmit" class="primary" type="submit">Отправить сообщение <span>→</span></button>
+    </form>
+  </dialog>
+  <dialog id="forgotDialog" class="sheet" aria-labelledby="forgotTitle">
+    <button class="close" data-close aria-label="Закрыть">×</button><span class="kicker">ВОССТАНОВЛЕНИЕ ДОСТУПА</span><h2 id="forgotTitle">Забыли пароль?</h2><p>Введи подтверждённую почту. Если она привязана к аккаунту, мы отправим одноразовую ссылку.</p>
+    <form id="forgotForm" class="edit-form"><label>Электронная почта<input id="forgotEmail" type="email" required autocomplete="email" maxlength="254" placeholder="name@example.com"></label><p id="forgotError" class="form-error" role="alert"></p><p id="forgotSuccess" class="form-success" role="status"></p><button id="forgotSubmit" class="primary" type="submit">Отправить ссылку <span>→</span></button></form>
+  </dialog>
+  <dialog id="verificationResendDialog" class="sheet" aria-labelledby="verificationResendTitle">
+    <button class="close" data-close aria-label="Закрыть">×</button><span class="kicker">ПОДТВЕРЖДЕНИЕ ПОЧТЫ</span><h2 id="verificationResendTitle">Не пришло письмо?</h2><p>Укажи почту, которую вводил при регистрации. Если аккаунт ещё не подтверждён, отправим ссылку повторно.</p>
+    <form id="verificationResendForm" class="edit-form"><label>Электронная почта<input id="verificationResendEmail" type="email" required autocomplete="email" maxlength="254" placeholder="name@example.com"></label><p id="verificationResendError" class="form-error" role="alert"></p><p id="verificationResendSuccess" class="form-success" role="status"></p><button id="verificationResendSubmit" class="primary" type="submit">Отправить подтверждение <span>→</span></button></form>
+  </dialog>
+  <dialog id="resetDialog" class="sheet" aria-labelledby="resetTitle">
+    <button class="close" data-close aria-label="Закрыть">×</button><span class="kicker">НОВЫЙ ПАРОЛЬ</span><h2 id="resetTitle">Верни доступ</h2><p>Придумай новый пароль длиной не менее 8 символов.</p>
+    <form id="resetForm" class="edit-form"><label>Новый пароль<span class="password-field"><input id="resetPassword" type="password" required autocomplete="new-password" minlength="8" maxlength="128" placeholder="Новый пароль"><button class="password-toggle" type="button" data-password-toggle="resetPassword" aria-label="Показать пароль" aria-pressed="false" title="Показать пароль"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></button></span></label><p id="resetError" class="form-error" role="alert"></p><button id="resetSubmit" class="primary" type="submit">Сохранить новый пароль <span>✓</span></button></form>
+  </dialog>
+  <dialog id="aiDialog" class="sheet" aria-labelledby="aiTitle">
+    <button class="close" data-close aria-label="Закрыть">×</button>
+    <span class="kicker">ИЗ ТЕКСТА В КОЛЛЕКЦИЮ</span><h2 id="aiTitle">Найти важное</h2>
+    <p>Вставь описание, расшифровку ролика или текст подборки. AI выделит фильмы, книги, статьи, игры, события, места, рецепты, шутки и личные планы — ты выберешь, что сохранить.</p>
+    <form id="analyzeForm" class="edit-form">
+      <label>Текст для разбора<textarea id="analyzeText" required maxlength="12000" rows="7" placeholder="Например: три фильма на выходные — «Идеальные дни» (2023), «Патерсон» (2016)…"></textarea></label>
+      <label>Ссылка на источник — необязательно<input id="analyzeSource" type="url" maxlength="2000" placeholder="https://…"></label>
+      <p class="capture-hint">Ссылка прикрепится к карточкам. Для разбора самого видео используй поле на главной странице.</p>
+      <p id="analyzeAvailability" class="ai-availability">Подключаем AI. Пока можно сохранять вручную.</p><p class="trial-status hidden" id="trialStatusDialog" role="status"></p>
+      <p id="analyzeError" class="form-error" role="alert"></p>
+      <button class="primary" id="analyzeSubmit" type="submit" disabled>Найти карточки <span>✦</span></button>
+    </form>
+    <button class="text-btn billing-shortcut hidden" type="button" data-billing>AI-разборы и тарифы</button>
+  </dialog>
+  <dialog id="addDialog" class="sheet" tabindex="-1" aria-labelledby="addTitle">
+    <button class="close" data-close aria-label="Закрыть">×</button><span class="kicker">ЕЩЁ ОДНО ЖЕЛАНИЕ</span><h2 id="addTitle">Сохранить на потом</h2>
+    <form id="addForm" class="edit-form"><label>Название<input id="itemTitle" required maxlength="200" placeholder="Короткое название"></label><div class="form-row"><label>Категория<select id="itemType"><option value="film">Фильм</option><option value="book">Книга</option><option value="article">Статья</option><option value="game">Игра</option><option value="event">Событие</option><option value="place">Место</option><option value="joke">Шутка / анекдот</option><option value="recipe">Рецепт</option><option value="custom">Своё</option></select></label><label id="itemYearLabel">Год<input id="itemYear" maxlength="4" inputmode="numeric" pattern="[0-9]{4}|" placeholder="Необязательно"></label></div><div id="filmFields" class="film-fields hidden"><label>Жанр<input id="itemGenre" maxlength="200" placeholder="Например, драма"></label><label>Описание<textarea id="itemDescription" maxlength="3000" rows="3" placeholder="Краткое описание фильма без спойлеров"></textarea></label><p class="film-fields-hint">Для фильма укажи год, жанр и короткое описание.</p></div><div id="recipeFields" class="recipe-fields hidden"><label>Краткое описание блюда<textarea id="itemRecipeSummary" maxlength="3000" rows="2" placeholder="Коротко о блюде"></textarea></label><label>Ингредиенты<textarea id="itemIngredients" maxlength="21000" rows="5" placeholder="Например, 200 г муки&#10;По одному ингредиенту на строку"></textarea></label><p class="recipe-fields-hint">Укажи количество, если оно есть в источнике.</p><label>Шаги приготовления<textarea id="itemSteps" maxlength="21000" rows="5" placeholder="Например, смешай сухие ингредиенты&#10;По одному шагу на строку"></textarea></label></div><label>Ссылка<input id="itemSource" type="url" maxlength="2000" placeholder="https://…"></label><label><span id="itemNoteRegular">Почему хочу сохранить</span><span id="itemNoteJoke" class="hidden">Текст шутки или анекдот</span><textarea id="itemNote" maxlength="3000" rows="4" placeholder="Текст или заметка"></textarea></label><p class="form-error" id="addError" role="alert"></p><button class="primary" id="addSubmit" type="submit">Добавить в коллекцию <span>→</span></button></form>
+  </dialog>
+  <dialog id="demoDialog" class="sheet" aria-labelledby="demoTitle">
+    <button class="close" data-close aria-label="Закрыть">×</button><div class="success">✦</div><span class="kicker" id="resultsKicker">ДЕМОНСТРАЦИЯ</span><h2 id="demoTitle">3 фильма для вечера</h2><p id="resultsIntro">Это тестовая подборка. Выбранные карточки сохранятся в коллекцию.</p><div class="found-list" id="foundList"></div><p class="form-error" id="demoError" role="alert"></p><button class="primary" id="saveResults">Сохранить выбранное <span>→</span></button>
+  </dialog>
+  <dialog id="detailDialog" class="sheet detail-sheet" tabindex="-1" aria-labelledby="detailTitle">
+    <button class="close" data-close aria-label="Закрыть">×</button>
+    <button id="editNoteButton" class="close detail-edit-icon" type="button" aria-label="Редактировать заметку" title="Редактировать заметку"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.7 3.2h4.6l.5 2.3c.7.2 1.3.6 1.8 1l2.2-.9 2.3 4-1.7 1.7a7.6 7.6 0 0 1 0 2.1l1.7 1.7-2.3 4-2.2-.9c-.5.4-1.1.7-1.8 1l-.5 2.3H9.7l-.5-2.3c-.7-.2-1.3-.6-1.8-1l-2.2.9-2.3-4 1.7-1.7a7.6 7.6 0 0 1 0-2.1L2.9 9.6l2.3-4 2.2.9c.5-.4 1.1-.7 1.8-1l.5-2.3Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+    <span class="kicker" id="detailType"></span><h2 id="detailTitle"></h2>
+    <div id="detailDescription" class="detail-description hidden"></div>
+    <section id="detailRecipe" class="recipe-details hidden" aria-labelledby="detailIngredientsTitle"><section id="detailIngredientsSection"><h3 id="detailIngredientsTitle">Ингредиенты</h3><ul id="detailIngredients"></ul></section><section id="detailStepsSection"><h3 id="detailStepsTitle">Шаги приготовления</h3><ol id="detailSteps"></ol></section></section>
+    <section id="detailNoteRead" class="detail-note-read hidden" aria-labelledby="detailNoteViewRegular">
+      <h3><span id="detailNoteViewRegular">Моя заметка</span><span id="detailNoteViewJoke" class="hidden">Текст шутки или анекдота</span></h3>
+      <div id="detailNoteText" class="detail-note-text"></div>
+    </section>
+    <a id="detailFactsSource" class="source-link hidden" target="_blank" rel="noopener noreferrer">Источник сведений ↗</a>
+    <a id="detailSource" class="source-link" target="_blank" rel="noopener noreferrer">Открыть источник ↗</a>
+    <form id="detailForm" class="edit-form hidden">
+      <div id="detailRecipeEdit" class="recipe-edit-fields hidden"><label>Краткое описание блюда<textarea id="detailRecipeDescription" maxlength="3000" rows="2"></textarea></label><label>Ингредиенты<textarea id="detailIngredientsInput" maxlength="21000" rows="5"></textarea></label><label>Шаги приготовления<textarea id="detailStepsInput" maxlength="21000" rows="5"></textarea></label><p class="recipe-fields-hint">По одному пункту на строку. Сохраняй количества и порядок приготовления.</p></div>
+      <label><span id="detailNoteRegular">Моя заметка</span><span id="detailNoteJoke" class="hidden">Текст шутки или анекдота</span><textarea id="detailNote" rows="4" maxlength="3000" placeholder="Текст или заметка"></textarea></label>
+      <p class="form-error" id="detailError" role="alert"></p>
+      <div class="detail-edit-buttons"><button class="primary" type="submit">Сохранить изменения</button><button id="cancelDetailEdit" class="text-btn" type="button">Отмена</button></div>
+    </form>
+    <div class="detail-actions">
+      <button id="detailDone" class="detail-done-action" type="button" aria-pressed="false"><span id="detailDoneLabel">Уже посмотрел</span><span id="detailDoneUndo" class="hidden"></span></button>
+      <button id="deleteItem" class="detail-delete-action" type="button">Удалить</button>
+    </div>
+    <footer id="detailArtworkCredit" class="hidden"><span>Источник изображения</span> · <a id="artworkSourceLink" target="_blank" rel="noopener noreferrer"></a><span id="artworkLicenseSeparator"> · </span><a id="artworkLicenseLink" target="_blank" rel="noopener noreferrer"></a></footer>
+  </dialog>
+  <dialog id="deleteDialog" class="sheet delete-sheet" aria-labelledby="deleteTitle"><button class="close" data-close aria-label="Закрыть">×</button><span class="kicker">ПОДТВЕРЖДЕНИЕ</span><h2 id="deleteTitle">Удалить карточку?</h2><p id="deleteMessage"></p><p id="deleteError" class="form-error" role="alert"></p><div class="delete-buttons"><button id="cancelDelete" class="text-btn" type="button">Оставить</button><button id="confirmDelete" class="danger-button" type="button">Да, удалить</button></div></dialog>
+  <dialog id="profileDialog" class="sheet account-sheet" aria-labelledby="profileTitle">
+    <button class="close" data-close aria-label="Закрыть">×</button>
+    <span class="kicker">ЛИЧНЫЙ КАБИНЕТ</span>
+    <h2 id="profileTitle" class="profile-title"><span class="profile-username" id="profileUsername"></span></h2>
+    <p id="profileStorageCopy">Твои сохранения доступны на всех устройствах после входа.</p>
+    <button class="faq-profile-link" type="button" data-action="faq" data-close>FAQ и поддержка <span aria-hidden="true">→</span></button>
+    <div class="email-panel">
+      <div class="email-panel-head"><b>Почта для восстановления</b><button class="text-btn hidden" id="changeEmail" type="button">Сменить почту</button></div>
+      <p id="mailDeliveryStatus" class="email-warning hidden"></p>
+      <p id="profileEmailStatus"></p>
+      <form id="emailForm" class="edit-form">
+        <label>Электронная почта<input id="profileEmail" type="email" required autocomplete="email" maxlength="254" placeholder="name@example.com"></label>
+        <p id="emailError" class="form-error" role="alert"></p>
+        <button id="emailSubmit" class="primary" type="submit">Сохранить и подтвердить <span>→</span></button>
+        <button id="cancelEmailChange" class="text-btn hidden" type="button">Отмена</button>
+      </form>
+      <button id="resendEmail" class="text-btn hidden" type="button">Отправить письмо ещё раз</button>
+    </div>
+    <section class="credits-panel" aria-labelledby="creditsTitle">
+      <div class="credits-panel-copy">
+        <span class="credits-kicker" id="creditsTitle">AI-разборы</span>
+        <strong class="credits-amount" id="creditsAmount" aria-live="polite">—</strong>
+        <p id="creditsDetails">Загрузка баланса…</p>
+      </div>
+      <button class="primary credits-buy" id="profileBilling" type="button" data-billing>Купить генерации <span>→</span></button>
+      <p class="credits-note" id="creditsNote"></p>
+    </section>
+    <section class="owner-stats hidden" id="ownerStatsPanel" aria-labelledby="ownerStatsTitle">
+      <div class="owner-stats-copy"><span class="credits-kicker" id="ownerStatsTitle">Статистика сайта</span><strong>Зарегистрированных аккаунтов</strong></div>
+      <strong class="owner-count" id="ownerAccountCount" aria-live="polite">—</strong>
+    </section>
+    <section class="owner-resources hidden" id="ownerResourcesPanel" aria-labelledby="ownerResourcesTitle">
+      <div class="owner-resources-head">
+        <div class="owner-stats-copy"><span class="credits-kicker" id="ownerResourcesTitle">Ресурсы сайта</span><strong>Только для владельца</strong></div>
+        <button class="text-btn" id="ownerResourceRefresh" type="button">Обновить ↻</button>
+      </div>
+      <div class="owner-resource-grid">
+        <article class="owner-resource-card">
+          <span>Место на сервере</span>
+          <strong id="ownerDiskUsed" aria-live="polite">—</strong>
+          <small id="ownerDiskFree">Свободно: —</small>
+        </article>
+        <article class="owner-resource-card">
+          <span>База данных</span>
+          <strong id="ownerDatabaseSize" aria-live="polite">—</strong>
+          <small>Размер базы и текущего журнала</small>
+        </article>
+        <article class="owner-resource-card owner-resource-openai">
+          <span>Расход OpenAI</span>
+          <div class="owner-cost-row"><small>Сегодня (UTC)</small><strong id="ownerOpenAIToday" aria-live="polite">—</strong></div>
+          <div class="owner-cost-row"><small>С начала месяца</small><strong id="ownerOpenAIMonth" aria-live="polite">—</strong></div>
+          <small id="ownerOpenAINote">Загрузка расходов…</small>
+          <a id="ownerAdminKeyLink" class="hidden" href="https://platform.openai.com/settings/organization/admin-keys" target="_blank" rel="noopener noreferrer">Настроить доступ к расходам ↗</a>
+          <a href="https://platform.openai.com/settings/organization/billing/overview" target="_blank" rel="noopener noreferrer">Проверить баланс в OpenAI Platform ↗</a>
+        </article>
+      </div>
+      <p class="owner-resources-status" id="ownerResourcesStatus" role="status" aria-live="polite"></p>
+    </section>
+    <button class="logout-button" id="logoutButton" type="button">Выйти из аккаунта</button>
+  </dialog>
+  <dialog id="billingDialog" class="sheet" aria-labelledby="billingTitle">
+    <button class="close" data-close aria-label="Закрыть">×</button>
+    <span class="kicker">НА ПОТОМ</span>
+    <h2 id="billingTitle">AI-разборы и тарифы</h2>
+    <div class="billing-plans" aria-label="Пакеты AI-разборов">
+      <section class="billing-plan">
+        <span class="billing-plan-badge">Дешевле</span>
+        <h3>10 разборов</h3>
+        <div class="billing-price"><strong>99 ₽</strong><span>разовая оплата</span></div>
+        <button type="button" class="primary" data-plan="pack" data-buy-label="Купить за 99 ₽">Купить за 99 ₽</button>
+        <ul>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m6.5 10 2.2 2.2 4.8-5"/></svg><span>10 AI-разборов</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m6.5 10 2.2 2.2 4.8-5"/></svg><span>Без срока действия</span></li>
+        </ul>
+      </section>
+      <section class="billing-plan billing-plan-featured">
+        <span class="billing-plan-badge">Выгоднее</span>
+        <h3>30 разборов</h3>
+        <div class="billing-price"><strong>199 ₽</strong><span>разовая оплата</span></div>
+        <button type="button" class="primary" data-plan="pack30" data-buy-label="Купить за 199 ₽">Купить за 199 ₽</button>
+        <ul>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m6.5 10 2.2 2.2 4.8-5"/></svg><span>30 AI-разборов</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m6.5 10 2.2 2.2 4.8-5"/></svg><span>Около 6,63 ₽ за разбор</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m6.5 10 2.2 2.2 4.8-5"/></svg><span>Без срока действия</span></li>
+        </ul>
+      </section>
+    </div>
+    <section class="billing-info" aria-labelledby="billingInfoTitle">
+      <h3 id="billingInfoTitle">Как расходуются разборы</h3>
+      <ul>
+        <li>Один разбор обрабатывает одну ссылку, текст или скриншот либо видео длительностью до 3 минут.</li>
+        <li>Если AI создаст из одного материала несколько карточек, все они войдут в один разбор.</li>
+        <li>Медиатека и ручное добавление бесплатны. Оплачиваются только AI-разборы.</li>
+      </ul>
+      <p>Пакет оплачивается один раз: автоматических повторных списаний нет. Купленные разборы не сгорают.</p>
+    </section>
+    <p id="billingTrialIntro" class="hidden">На пробу — 3 AI-разбора один раз.</p>
+    <p id="billingBalance" class="trial-status hidden"></p>
+    <p id="billingAvailability" role="status"></p>
+    <p id="billingStatus" role="status"></p>
+    <p class="billing-legal">Демо-версия: оплата и сохранение не подключены.</p>
+    <button class="text-btn hidden" id="checkPayment" type="button">Проверить оплату</button>
+  </dialog>
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js?v=20261203-memory-demo-1"></script>
+</body>
+</html>
