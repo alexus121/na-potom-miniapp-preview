@@ -1,5 +1,5 @@
-import { createLibrary, DEMO_ITEMS } from './library.mjs?v=20261203-github-demo-fix-3';
-import { locale, tr, setLocale, translatePage } from './i18n.mjs?v=20261203-memory-demo-1';
+import { createLibrary, DEMO_ITEMS } from './library.mjs?v=20261203-miniapp-library-first-1';
+import { locale, tr, setLocale, translatePage } from './i18n.mjs?v=20261203-miniapp-library-first-1';
 import { artworkFor, artworkKey, clearArtwork } from './artwork.mjs?v=20261117-open-images-3';
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
@@ -199,6 +199,7 @@ function showApp() {
   const username = String(session?.username || 'demo');
   $('#profileUsername').textContent = session?.telegram_authenticated ? username : '@' + username;
   updateAIState(); updateProfile(); render();
+  if (query.get('miniapp') === '1' || window.Telegram?.WebApp?.initData) setView('library', false);
   if (returnedPayment && !isDemo) {
     paymentToCheck = returnedPayment;
     returnedPayment = '';
@@ -544,7 +545,9 @@ function renderLibrary() {
     return sortOrder === 'oldest' ? aDate - bDate : bDate - aDate;
   });
   const categoryEmpty = activeFilter !== 'all' && !items.some(item => item.type === activeFilter);
-  const emptyState = categoryEmpty
+  const emptyState = items.length === 0
+    ? '<div class="empty-state"><h3>' + tr('Пока здесь пусто') + '</h3><p>' + tr('Добавь первую карточку — всё, что захочешь сохранить, появится здесь.') + '</p></div>'
+    : categoryEmpty
     ? '<div class="empty-state"><h3>' + tr('В этой категории пока нет карточек') + '</h3><p>' + tr('Добавленные сюда карточки появятся в этой категории.') + '</p></div>'
     : '<div class="empty-state"><h3>' + tr('Ничего не нашлось') + '</h3><p>' + tr('Добавь карточку или попробуй другое слово и статус.') + '</p></div>';
   $('#libraryList').innerHTML = filtered.map(renderMiniCard).join('') || emptyState;
@@ -566,12 +569,12 @@ function updateAIState() {
   const trial = session?.trial;
   const verified = session?.identity_verified === true || session?.email_verified === true;
   const exhausted = trial?.enabled && !trial.unlimited && trial.available <= 0;
-  const message = tr(isDemo ? 'Демо без хранения: твои изменения действуют только до закрытия страницы. После перезапуска вернутся примеры. AI пока не подключён.' :
+  const message = tr(isDemo ? 'Карточки хранятся только пока приложение открыто. AI пока не подключён.' :
     !enabled ? 'Подключаем AI. Пока можно сохранять вручную.' :
     exhausted ? 'Не хватает AI-разборов. Выбери тариф или пакет.' :
     trial?.enabled && !verified ? 'Подтверди почту по ссылке из письма, чтобы войти в аккаунт.' :
     'AI готов: вставь публичную ссылку или разбери текст подборки.');
-  $('#captureHint').textContent = tr(isDemo ? 'Добавляй карточки вручную для проверки интерфейса. Изменения хранятся только в памяти этой страницы. После закрытия или перезагрузки вернутся примеры. Разбор ссылок и AI пока не подключены.' :
+  $('#captureHint').textContent = tr(isDemo ? 'Добавляй карточки вручную. Они хранятся только в памяти этой страницы и исчезнут после закрытия или перезагрузки. Разбор ссылок и AI пока не подключены.' :
     !enabled ? 'Ссылку и карточки можно сохранить вручную. AI-разбор сейчас недоступен.' :
     'Вставь публичную ссылку, чтобы разобрать подборку. Видео по ссылке можно разбирать длительностью до 3 минут. Скриншот можно загрузить кнопкой выше; он отправится в AI и не сохранится в медиатеке.');
   $('#aiAvailability').textContent = message;
@@ -1310,7 +1313,7 @@ async function boot() {
       await refreshItems(); showApp(); return;
     }
     if (isDemo) {
-      localLibrary = createLibrary(createInMemoryStorage()); items = localLibrary.list(); session = {authenticated: true, username: 'demo', ai_enabled: false};
+      localLibrary = createLibrary(createInMemoryStorage(), {initialItems: []}); items = localLibrary.list(); session = {authenticated: true, username: 'demo', ai_enabled: false};
       showApp(); return;
     }
     if (!safeTransport) {
