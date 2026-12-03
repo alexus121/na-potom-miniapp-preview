@@ -114,7 +114,7 @@ function identity(item) {
 function serialize(items) { return JSON.stringify({version: 1, items}); }
 
 /** Local, single-browser library. A future shared API can replace this adapter. */
-export function createLibrary(storage) {
+export function createLibrary(storage, {initialItems = INITIAL_ITEMS} = {}) {
   if (!storage || typeof storage.getItem !== 'function' || typeof storage.setItem !== 'function') {
     throw new Error('Хранилище браузера недоступно.');
   }
@@ -130,7 +130,7 @@ export function createLibrary(storage) {
     items = next;
   }
   if (raw === null) {
-    persist(INITIAL_ITEMS.map(item => ({...item})));
+    persist(initialItems.map(item => ({...item})));
   } else {
     try {
       const payload = JSON.parse(raw);
